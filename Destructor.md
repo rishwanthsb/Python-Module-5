@@ -21,9 +21,17 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+
+<img width="385" height="221" alt="image" src="https://github.com/user-attachments/assets/9ef0c236-2613-4ac9-be49-73f7683b1001" />
+
 
 ## 🧪 Output
 
+
+<img width="345" height="151" alt="image" src="https://github.com/user-attachments/assets/4fbd01f4-37ea-4524-baf8-dd6bf3f403f8" />
+
+
 ## Result
+
+Thus the code is written and executed successfully
 
